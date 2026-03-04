@@ -1,7 +1,7 @@
 # TabSorter2 - Enhancing your browsing experience 1 click at a time
 
 
-[![Current Release](https://img.shields.io/badge/last_release-v2.3.1-blue)](https://chrome.google.com/webstore/detail/tabsorter2/lmmmdnmgmgnimgcfbnomdgeldehlfafn)
+[![Current Release](https://img.shields.io/badge/last_release-v2.3.1-blue)](https://chromewebstore.google.com/detail/tabsorter2/lmmmdnmgmgnimgcfbnomdgeldehlfafn)
 [![GitHub Discussions](https://img.shields.io/github/discussions/mimieam/TabSorter2)](https://github.com/Mimieam/TabSorter2/discussions)
 
 
