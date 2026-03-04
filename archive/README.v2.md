@@ -35,7 +35,7 @@ So what can you expect with **TabSorter2 v2.0.0**?
 - The basic core features, **Merge/Sort/Shuffle/Save/Load** along with bug fixes/security updates, will remain **free forever for everyone**
 - The advanced and experimental features will require a small monthly payment of $4.99 to enjoy.
 
-My hope is that with your continuous support, I will be able to keep on improving TS2 and release new features every ever 2 to 3 months (I do have a long list of new features as well as other productivity extensions... [WsL](https://chrome.google.com/webstore/detail/workspacelive/dlobignndchnmiaeeoldclglifpbdojo)👀.
+My hope is that with your continuous support, I will be able to keep on improving TS2 and release new features every ever 2 to 3 months (I do have a long list of new features as well as other productivity extensions... [WsL](https://chromewebstore.google.com/detail/workspacelive/dlobignndchnmiaeeoldclglifpbdojo)👀.
 
 <br>
 
